@@ -48,19 +48,12 @@
 </p>
 
 
+<div align="center">
 
-<!-- ═══════════ ۸. استاتوس و فعالیت گیت‌هاب ═══════════ -->
+<img src="./pink-frame.svg" width="100%" />
 
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sorayaua&show_icons=true&theme=rose&hide_border=true&include_all_commits=true&count_private=true&title_color=FF8FAB&icon_color=FF8FAB&text_color=8A4F5E&bg_color=FFF0F4" height="165"/>
-  
-</p>
-
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sorayaua&theme=rose&hide_border=true&bg_color=FFF0F4&color=FF8FAB&line=FF8FAB&point=8A4F5E" />
-</p>
 
 
 
