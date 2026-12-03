@@ -49,9 +49,7 @@
 
 
 <div align="center">
-
-<img src="./pink-frame.svg" width="100%" />
-
+  <img src="./Pink_frame.svg" width="100%" />
 </div>
 
 
