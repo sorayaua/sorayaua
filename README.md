@@ -4,7 +4,7 @@
 
 # Hi, I'm Soraya 💖
 
-### 🎓 Computer Engineering Student &nbsp;·&nbsp; 🌱 Always Learning
+### 🎓 Computer Engineering Student &nbsp;·&nbsp;
 
 ![PHP](https://img.shields.io/badge/PHP-8A63D2?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FF5FA2?style=for-the-badge&logo=javascript&logoColor=white)
