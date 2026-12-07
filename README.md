@@ -4,7 +4,7 @@
 
 # Hi, I'm Soraya 💖
 
-### 🎓 Computer Engineering Student &nbsp;
+### 🎓 Computer Engineering Student &nbsp;·&nbsp; 🌱 Always Learning
 
 ![PHP](https://img.shields.io/badge/PHP-8A63D2?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FF5FA2?style=for-the-badge&logo=javascript&logoColor=white)
@@ -45,8 +45,7 @@ Students with empty car seats meet classmates on the same route and share the co
 
 [![Gmail](https://img.shields.io/badge/Gmail-FF5FA2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sorayabalochibts@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-A06CFF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sorayaua)
-[![[LinkedIn]
-(https://www.linkedin.com/in/soraya-balochi-0b0807452?utm_source=share_via&utm_content=profile&utm_medium=member_ios)]]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4DA8F7?style=for-the-badge&logo=linkedin&logoColor=white)](https://sorayaua.github.io/hamkelas-safar-assignments/T4_Accounts.html)
 
 &nbsp;
 
