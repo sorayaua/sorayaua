@@ -1,68 +1,52 @@
-<!-- ═══════════ ۱. موج صورتی ═══════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFC2D1&height=120&section=header&text=Welcome&fontSize=30&fontColor=8A4F5E" />
+
+<img src="welcome.svg" alt="Welcome - Soraya Balochi" width="100%">
+
+# Hi, I'm Soraya 💖
+
+### 🎓 Computer Engineering Student &nbsp;·&nbsp; 🌱 Always Learning
+
+![PHP](https://img.shields.io/badge/PHP-8A63D2?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-FF5FA2?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-4DA8F7?style=for-the-badge&logo=html5&logoColor=white)
+
 </div>
 
-<!-- ═══════════ ۲. اسم: Soraya Balochi ═══════════ -->
-<h1 align="center">Soraya Balochi</h1>
+&nbsp;
 
-<!-- ═══════════ ۳. متن خوش‌آمد و معرفی (انگلیسی) ═══════════ -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=FF8FAB&center=true&vCenter=true&width=520&lines=Welcome+to+my+profile+%F0%9F%91%8B;Computer+Engineering+Student;Always+Learning+Something+New" alt="Typing SVG" />
-</p>
+I love turning ideas into things people can actually use. 
+Right now I'm learning something new every day, and building a project I truly care about. ✨
 
+- 🎓 **Computer Engineering student**
+- 🌱 **Always learning**, one commit at a time
+- 💻 I work with **PHP**, **JavaScript** and **HTML**
+- 🚗 Building **Hamkelas Safar**, a verified student carpooling network
 
-<!-- ═══════════ ۴. راه‌های ارتباطی ═══════════ -->
-<p align="center">
-  <a href="https://t.me/sorayaua"><img src="https://img.shields.io/badge/Telegram-FFC2D1?style=for-the-badge&logo=telegram&logoColor=8A4F5E"></a>
-  <a href="https://www.linkedin.com/in/soraya-balochi-0b0807452?utm_source=share_via&utm_content=profile&utm_medium=member_ios"><img src="https://img.shields.io/badge/LinkedIn-FF8FAB?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:sorayabalochibts@gmail.com"><img src="https://img.shields.io/badge/Gmail-FFB3C6?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+<p align="center">💗 &nbsp;✦&nbsp; 💜 &nbsp;✦&nbsp; 💙</p>
 
+## 🚗 My Project: Hamkelas Safar
 
+<img align="right" width="120" src="https://raw.githubusercontent.com/sorayaua/hamkelas-safar-assignments/main/mascot-sticker.png" alt="Rahaam, the Hamkelas Safar mascot">
 
+Students with empty car seats meet classmates on the same route and share the cost.
+**One route, shared journey, lower costs.** *(Verified students only, phone numbers stay hidden until a request is accepted.)*
 
+[![Live site](https://img.shields.io/badge/Live_site-FF5FA2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sorayaua.github.io/hamkelas-safar/)
+[![Source code](https://img.shields.io/badge/Source_code-A06CFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sorayaua/hamkelas-safar)
+[![Presentation](https://img.shields.io/badge/Presentation-4DA8F7?style=for-the-badge&logo=googleslides&logoColor=white)](https://sorayaua.github.io/hamkelas-safar-assignments/)
 
+<br clear="right">
 
+## 👀 Profile Visitors
 
-<!-- ═══════════ ۶. زبان‌هایی که باهاشون کد می‌نویسم ═══════════ -->
-## 🛠 Languages I Code With
+<img src="https://komarev.com/ghpvc/?username=sorayaua&label=Visitors&color=ff5fa2&style=for-the-badge" alt="Profile visitors">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,cpp,git,github,vscode&perline=8" />
-</p>
+## 💌 Let's Connect
 
+[![Gmail](https://img.shields.io/badge/Gmail-FF5FA2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sorayabalochibts@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-A06CFF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sorayaua)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4DA8F7?style=for-the-badge&logo=linkedin&logoColor=white)](https://sorayaua.github.io/hamkelas-safar-assignments/T4_Accounts.html)
 
+&nbsp;
 
-<!-- ═══════════ ۷. پروژه: هم‌کلاس سفر ═══════════ -->
-## 🚀 Hamkelas Safar
-
-<p align="center">
-  <a href="https://sorayaua.github.io/hamkelas-safar/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_View_Site-FF8FAB?style=for-the-badge&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  یک وب‌سایت برای هماهنگی و همسفر شدن با همدانشجویات💗
-</p>
-
-
-<div align="center">
-  <img src="./Pink_frame.svg" width="100%" />
-</div>
-
-
-
-
-<!-- ═══════════ ۹. تشکر پایانی ═══════════ -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sorayaua&label=Profile%20Views&color=FF8FAB&style=flat" />
-  <br/><br/>
-  <b>Thanks for visiting 💗</b>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFC2D1&height=100&section=footer" />
-</div>
-
-
-
+<img src="thanks.svg" alt="Thanks for visiting" width="100%">
