@@ -47,5 +47,7 @@ Students with empty car seats meet classmates on the same route and share the co
 [![Telegram](https://img.shields.io/badge/Telegram-A06CFF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sorayaua)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4DA8F7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soraya-balochi-0b0807452/)
 &nbsp;
+![WhatsApp](https://img.shields.io/badge/WhatsApp-%40sorayauaa-6C8CFF?style=for-the-badge&logo=whatsapp&logoColor=white)
+[![Instagram](https://img.shields.io/badge/Instagram-FF3D9A?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/imstar__r)
 
 <img src="thanks.svg" alt="Thanks for visiting" width="100%">
